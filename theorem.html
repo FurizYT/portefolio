@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BIACI Tao - Portefolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+        MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+        }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="brand">BIACI Tao - Portefolio</div>
+          <div class="nav">
+            <a href="index.html">Aperçu</a>
+            <a href="index.html#projets">Projets</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="article-page">
+      <div class="container article-shell">
+        <div class="article-card">
+          <p class="eyebrow">Mathématiques</p>
+          <h1>Mon théorème</h1>
+
+          <div class="theorem">
+            $$
+            \forall r \in ]+2,+\infty[,\ \exists q \in \mathbb{P}: r < q \le (r+1)^\alpha
+            $$
+            $$
+            \text{avec } \alpha = \frac{\ln 5}{\ln 4}
+            $$
+          </div>
+
+          <p class="lead">
+            <em>Pour tout réel r > 2, il existe au moins un nombre premier $q$ entre $r$ et $(r+1)^\alpha$  </em>
+          </p>
+
+          <a class="btn btn-primary article-button" href="article.pdf" target="_blank" rel="noreferrer">
+            Lire la démonstration complète
+          </a>
+
+          <section class="article-section">
+            <h2>La problématique</h2>
+            <h3>Comment borner les écarts entre premiers ?</h3>
+            <p>Selon le théorème Mills publié par W. Mills en 1947,pour tout naturel $N$ il existe un premier $p$ entre $N^3$ et $(N+1)^3$, ce théorème à servi de de base pour mes recheches </p>
+          </section>
+
+          <section class="article-section">
+            <h2>Le principe</h2>
+            <p>On cherche a définir le plus petit réel $\alpha$ tel que pour deux premiers consécutifs $p$ et $q$, $q \le (p+1)^\alpha$</p>
+            <p>Ainsi on peux définir une fonction $\alpha (p,q)$ où $p$ et $q$ sont premiers telle que: </p>
+            $$
+            \alpha (p,q) = \frac{ln{(q)}}{ln{(p+1)}}
+            $$
+            <p>On aimerait montrer que le couple de premiers (3,5) donne le maximum de la fonction $\alpha (p,q)$</p>
+          </section>
+
+          <section class="article-section">
+            <h2>La preuve</h2>
+            <p>À partir du thèorème de Mills, on peux affirmer que pour tout entier $N$ il existe deux réels $p$ et $q$ tels que: </p>
+            $$
+            N^3 < p < q < (N+2)^3
+            $$ 
+            <p>$\alpha (N^3, (N+2)^3) > \alpha (p,q)$.On déifini $N_0$ = 6, pour tout $N \ge N_0, \alpha (N^3, (N+2)^3) < \alpha (3,5) $, </p>
+            <p>Pour les premiers $p \in [0, N^3[ $ et leurs premier suivant $q$ une vérification exhaustive montre que $max \ \alpha (p,q) = \frac{ln{5}}{ln{4}}$ ,atteinte pour $(3,5) $</p>
+    
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer id="contact">
+      <div class="container">
+        <p>Contact : tao.biaci@gmail.com</p>
+      </div>
+    </footer>
+  </body>

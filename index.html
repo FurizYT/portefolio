@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BIACI Tao - Portefolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="brand">BIACI Tao - Portefolio</div>
+          <div class="nav">
+            <a href="#presentation">Aperçu</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="presentation">
+        <div class="container hero-grid">
+          <div class="profile-card">
+            <div class="avatar"></div>
+            <div>
+              <strong>À propos</strong>
+              <p style="margin: 10px 0 0; color: var(--muted);">
+                Bonjour, je suis Tao, élève de Terminale générale, avec spécialités Mathématiques au lycée Jean Moulin, J'ambitionne de devenir technical game designer.
+              </p>
+            </div>
+          </div>
+
+          <aside class="projects-panel">
+            <h3>Mes projets</h3>
+            <div class="projects-list">
+              <a class="project-mini" href="projets/site-vitrine.html">
+                <div class="icon">🌐</div>
+                <div class="content">
+                  <strong>FurizScript</strong>
+                  <span>Compilateur et backend.</span>
+                </div>
+              </a>
+
+              <a class="project-mini" href="projets/portfolio-creatif.html">
+                <div class="icon">🎨</div>
+                <div class="content">
+                  <strong>Portfolio créatif</strong>
+                  <span>Design visuel et mise en scène.</span>
+                </div>
+              </a>
+
+              <a class="project-mini" href="projets/dashboard.html">
+                <div class="icon">⚙️</div>
+                <div class="content">
+                  <strong>Dashboard</strong>
+                  <span>Interface web fonctionnelle.</span>
+                </div>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="projets">
+        <div class="container">
+          <div class="section-title">
+            <h2>Mes projets</h2>
+            <p>Une sélection de réalisations et de liens vers les pages de chaque projet.</p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-compiler"></div>
+              <h3>Compilateur FurizScript</h3>
+              <p>J'ai développé un compilateur pour compiler mon propre language en différents backends</p>
+              <div class="project-footer">
+                <span class="tag">Language</span>
+                <a href="" class="project-link">Voir →</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-computer"></div>
+              <h3>Ordinateur 16-bits</h3>
+              <p>Voici un ordinateur 16-bits fonctionnel fait a partir de portes logiques sur le simulateur Turing Complete</p>
+              <div class="project-footer">
+                <span class="tag">Bas-niveau</span>
+                <a href="" class="project-link">Voir →</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-theorem"></div>
+              <h3>Mon théorème mathématique</h3>
+              <p>Mon théorème sur les bornes logarithmiques des nombres premiers.</p>
+              <div class="project-footer">
+                <span class="tag">Mathématiques</span>
+                <a href="theorem.html" class="project-link">Voir →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container">
+        <p>Contact : tao.biaci@gmail.com</p>
+      </div>
+    </footer>
+  </body>
+</html>
