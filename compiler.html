@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BIACI Tao - Portefolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+        MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+        }
+        };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="brand">BIACI Tao - Portefolio</div>
+          <div class="nav">
+            <a href="index.html">Aperçu</a>
+            <a href="index.html#projets">Projets</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="article-page">
+      <div class="container article-shell">
+        <div class="article-card">
+          <p class="eyebrow">Informatique</p>
+          <h1>Mon théorème</h1>
+
+          <div class="theorem">
+            Compilateur FurizScript
+          </div>
+
+          <section class="article-section">
+            En juin 2026, lorsque j'étais encore sur la conception de mon [ordinateur 16 bits], j'ai voulu pouvoir programmer sur celui ci dans d'autres languages que le code machine, c'est pour celà que je me suis mis en tête de construire mon propre langage.  
+          </section>
+
+          <section class="article-section">
+            Le language FurizScript possède une syntaxe proche du C#, ce fut ma principale inspiration et le langage qui m'a permi de coder le compilateur.
+            
+          </section>
+
+          <section class="article-section">
+            <h2>La preuve</h2>
+            <p>À partir du thèorème de Mills, on peux affirmer que pour tout entier $N$ il existe deux réels $p$ et $q$ tels que: </p>
+            $$
+            N^3 < p < q < (N+2)^3
+            $$ 
+            <p>$\alpha (N^3, (N+2)^3) > \alpha (p,q)$.On déifini $N_0$ = 6, pour tout $N \ge N_0, \alpha (N^3, (N+2)^3) < \alpha (3,5) $, </p>
+            <p>Pour les premiers $p \in [0, N^3[ $ et leurs premier suivant $q$ une vérification exhaustive montre que $max \ \alpha (p,q) = \frac{ln{5}}{ln{4}}$ ,atteinte pour $(3,5) $</p>
+    
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer id="contact">
+      <div class="container">
+        <p>Contact : tao.biaci@gmail.com</p>
+      </div>
+    </footer>
+  </body>
